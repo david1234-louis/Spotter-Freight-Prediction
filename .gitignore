@@ -1,0 +1,30 @@
+# Virtual environment
+.venv/
+
+# Python caches and local tooling
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Generated temporary files
+*.tmp
+*.bak
+*.log
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Private or assessment-provided datasets
+data/*.csv
+
+# Keep final repository prediction deliverables and model outputs
+!submission/*.csv
+!outputs/catboost_richer/*.cbm
+!outputs/catboost_richer/*.csv
+
+# Virtual environments in alternate locations
+.venv*/
